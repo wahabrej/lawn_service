@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "104615863445",
+    "project_id": "lawnservice-480c2",
+    "storage_bucket": "lawnservice-480c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104615863445:android:9d8f2831c1cd87ac44279c",
+        "android_client_info": {
+          "package_name": "com.example.lawn_lemur"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "104615863445-262pq265o42erk47laaqo67nuu78upgv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lawn_lemur",
+            "certificate_hash": "8f6ab3b120a3c7c7f5fc1751c2aede5f5ffca350"
+          }
+        },
+        {
+          "client_id": "104615863445-74pki1khtdg6pdg7dbhs6hakg7pa5e93.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALUkt1C9bDE9Vu6LCrBpoSXgeMxFWqK3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "104615863445-74pki1khtdg6pdg7dbhs6hakg7pa5e93.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "104615863445-h1uj4ocnmij331r38d1mre01eakmai5m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lawnServiceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

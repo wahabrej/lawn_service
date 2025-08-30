@@ -1,0 +1,101 @@
+{
+  "activePosts": [
+    {
+      "jobId": "1234",
+      "address": "421 Lakeview Drive, LA",
+      "date": "2025-05-20",
+      "time": "14:00",
+      "description": "Need lawn mowing and hedge trimming for a medium-sized yard. Some grass. Need lawn mowing and hedge trimming for a medium-sized yard. Some grass Need lawn mowing and hedge trimming for a medium-sized yard. Some grass. Need lawn mowing and hedge trimming for a medium-sized yard. Some grass..",
+      "price": 35,
+      "image": "https://images.pexels.com/photos/296230/pexels-photo-296230.jpeg"
+    },
+    {
+      "jobId": "1235",
+      "address": "78 Garden Street, NY",
+      "date": "2025-06-01",
+      "time": "10:30",
+      "description": "Front yard needs clean-up and leaf blowing.",
+      "price": 45,
+      "image": "https://images.pexels.com/photos/58997/pexels-photo-58997.jpeg"
+    },
+    {
+      "jobId": "1236",
+      "address": "900 Maple Avenue, TX",
+      "date": "2025-06-10",
+      "time": "09:00",
+      "description": "Weekly maintenance job. Mowing and weeding.",
+      "price": 50,
+      "image": "https://images.pexels.com/photos/296230/pexels-photo-296230.jpeg"
+    }
+  ],
+  "pendingRequests": [
+    {
+      "jobId": "12345",
+      "user": {
+        "name": "Mary Freund",
+        "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+        "address": "1851 Lynch Street"
+      }
+    },
+    {
+      "jobId": "12346",
+      "user": {
+        "name": "Jacob W.",
+        "avatar": "https://randomuser.me/api/portraits/men/54.jpg",
+        "address": "Long Beach, CA"
+      }
+    },
+    {
+      "jobId": "12347",
+      "user": {
+        "name": "Alice Brown",
+        "avatar": "https://randomuser.me/api/portraits/women/72.jpg",
+        "address": "22 Coastal Blvd"
+      }
+    }
+  ],
+  "inProgressJobs": [
+    {
+      "jobId": "12348",
+      "user": {
+        "name": "Tom Gregory",
+        "avatar": "https://randomuser.me/api/portraits/men/23.jpg",
+        "address": "15 Pioneer Lane"
+      }
+    },
+    {
+      "jobId": "12349",
+      "user": {
+        "name": "Nina Patel",
+        "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+        "address": "760 Elm Street"
+      }
+    }
+  ],
+  "cancelledJobs": [
+    {
+      "jobId": "12350",
+      "user": {
+        "name": "Rodger Struck",
+        "avatar": "https://randomuser.me/api/portraits/men/37.jpg",
+        "address": "25 Saints Alley"
+      }
+    },
+    {
+      "jobId": "12351",
+      "user": {
+        "name": "Judith Rodriguez",
+        "avatar": "https://randomuser.me/api/portraits/women/30.jpg",
+        "address": "31/B Cedar Lane"
+      }
+    },
+    {
+      "jobId": "12352",
+      "user": {
+        "name": "Michael Chen",
+        "avatar": "https://randomuser.me/api/portraits/men/15.jpg",
+        "address": "101 Harbor Rd"
+      }
+    }
+  ]
+}

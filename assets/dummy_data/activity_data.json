@@ -1,0 +1,39 @@
+{
+  "activities": [
+    {
+      "id": 1,
+      "type": "job_accepted",
+      "title": "Job Accepted",
+      "message": "Alex W. has accepted your job for March 14.",
+      "time": "Today at 10:00 AM"
+    },
+    {
+      "id": 2,
+      "type": "eta_update",
+      "title": "ETA Update",
+      "message": "Alex is on the way. Estimated arrival in 15 minutes.",
+      "time": "Today at 10:00 AM"
+    },
+    {
+      "id": 3,
+      "type": "job_complete",
+      "title": "Job Complete",
+      "message": "Your lawn job is done.",
+      "time": "Today at 10:00 AM"
+    },
+    {
+      "id": 4,
+      "type": "payment_successful",
+      "title": "Payment Successful",
+      "message": "Payment of 60 has been processed for your job on 14th March",
+      "time": "Today at 10:00 AM"
+    },
+    {
+      "id": 5,
+      "type": "payment_successful",
+      "title": "Payment Successful",
+      "message": "Payment of 60 has been processed for your job on 14th March",
+      "time": "Today at 10:00 AM"
+    }
+  ]
+}
